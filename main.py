@@ -15,20 +15,23 @@ import tempfile
 # at 10% fragrance concentration, weighable on a 0.1g kitchen scale.
 TEXT = (
     "Black Opium-inspired kitchen perfume (public notes only, not the "
-    "original formula). Makes about 30g, a 10% eau de parfum. Weigh on a "
-    "0.1g scale into a clean amber glass bottle: pear accord 0.4g, pink "
-    "pepper oil 0.1g, coffee absolute 0.6g, jasmine sambac absolute 0.4g, "
-    "orange blossom absolute 0.3g, vanilla absolute 0.7g, patchouli oil "
-    "0.2g, cedarwood oil 0.3g (3.0g total), plus 27.0g perfumer's alcohol "
-    "(96%). Add the alcohol first, then vanilla, coffee, patchouli and "
-    "cedar; swirl until dissolved. Add jasmine and orange blossom, then "
-    "pear and pink pepper last; cap and shake gently for 10 seconds. "
-    "Macerate 14 days in a cool, dark cupboard, shaking once daily for the "
-    "first week, then rest 3 days; paper-filter only if cloudy. Patch "
-    "test: dab one drop inside the elbow, wait 24 hours, and do not use it "
-    "if the skin itches, burns or reddens. Keep away from eyes, broken "
-    "skin, flames and children; if sprayed skin reacts in sunlight, wash "
-    "it off and stop using it."
+    "original formula). Makes 30g, 10% eau de parfum. Put 27.0g "
+    "perfumer's alcohol (96%) in an amber bottle on a 0.1g scale; "
+    "re-tare for each addition. Warm thick absolutes in hands to drop "
+    "cleanly, then weigh "
+    "in vanilla absolute 0.8g, coffee absolute 0.6g, "
+    "patchouli oil 0.2g and cedarwood oil 0.3g, swirling until dissolved. "
+    "Add jasmine sambac absolute 0.3g and orange blossom absolute 0.4g, "
+    "then pear accord 0.3g and pink pepper oil 0.1g last (3.0g "
+    "undiluted total); cap and shake 10 seconds. Macerate 14 days "
+    "cool/dark, shaking daily in week 1, then rest 3 days; decant off "
+    "any sediment. Blotter-test after 1 hour; if coffee is harsh, add "
+    "vanilla "
+    "0.1g plus alcohol 0.9g and macerate 3 more days. Label, store "
+    "cool/dark, use within a year. Patch "
+    "test one drop inside the elbow for 24 hours; do not use it if it "
+    "itches, burns or reddens. Keep from eyes, broken skin, flames and "
+    "children; wash off and stop if skin reacts."
 )
 
 MAX_CHARS = 1000
@@ -42,7 +45,7 @@ def validate(text: str) -> None:
         raise ValueError(f"recipe must be 1-{MAX_CHARS} characters")
     for needle in (
         "coffee absolute 0.6g",
-        "vanilla absolute 0.7g",
+        "vanilla absolute 0.8g",
         "27.0g perfumer's alcohol",
         "Macerate 14 days",
         "Patch test",
